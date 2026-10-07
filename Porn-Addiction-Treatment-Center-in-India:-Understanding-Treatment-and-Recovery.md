@@ -1,3 +1,6 @@
+
+<img width="1502" height="801" alt="Porn Addiction Treatment Center in India" src="https://github.com/user-attachments/assets/74aca062-556c-4bd7-8c75-c492d5d55e8f" />
+
 <p><span style="font-weight: 400;">Pornography is easy to find on the internet and for some people watching it can turn into a habit that's hard to stop. When watching pornography starts to hurt relationships, work, school, sleep, mental health or daily tasks it could be helpful to get help from a professional. Getting support can make it easier to understand why someone is doing this and to find better ways to handle it.</span></p>
 <p><span style="font-weight: 400;">A </span><a href="https://www.athenabhs.com/pornography-addiction-treatment"><span style="font-weight: 400;">Porn Addiction Treatment Center in India</span></a><span style="font-weight: 400;"> can offer help to people who feel they cannot control their habit of watching pornography. The treatment might focus on how people behave, how they feel, how stressed they have anxiety, problems in relationships and other things that can lead to this behavior.</span></p>
 <h2><span style="font-weight: 400;">What Is Porn Addiction?</span></h2>
